@@ -1,0 +1,4 @@
+web | 10:00:01 GET /  200
+web | 10:00:04 GET /cart  500
+job | 10:00:02 job 7 started
+job | 10:00:05 ERROR job 7 failed
