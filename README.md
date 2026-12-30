@@ -1,8 +1,8 @@
-# zikir
+# hibit
 
 ## NAME
 
-zikir tails log output from several files at once and prints it as one stream, each line labelled with where it came from.
+hibit, the dubohap release, is a tool that tails log output from several files at once and prints it as one stream, each line labelled with where it came from.
 
 ## SYNOPSIS
 
